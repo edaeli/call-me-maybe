@@ -1,0 +1,17 @@
+[
+  {"prompt": "What is the sum of 2 and 3?"},
+  {"prompt": "What is the sum of 265 and 345?"},
+  {"prompt": "Greet shrek"},
+  {"prompt": "Greet john"},
+  {"prompt": "Reverse the string 'hello'"},
+  {"prompt": "Reverse the string 'constrained decoding'"},
+  {"prompt": "Multiply 7 by 6"},
+  {"prompt": "What is 12 times 12?"},
+  {"prompt": "Put the text 'quiet please' in upper case"},
+  {"prompt": "Is 42 an even number?"},
+  {"prompt": "Is 17 even?"},
+  {"prompt": "Set an alarm for 7 hours 30 minutes and turn it on"},
+  {"prompt": "Add 1.5 and 2.25"},
+  {"prompt": "Sum the list 1, 2, 3 and 4"},
+  {"prompt": "Create a user named Ada who is 36 years old"}
+]

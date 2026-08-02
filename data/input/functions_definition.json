@@ -1,0 +1,84 @@
+[
+  {
+    "name": "fn_add_numbers",
+    "description": "Add two numbers together and return their sum.",
+    "parameters": {
+      "a": {"type": "number"},
+      "b": {"type": "number"}
+    },
+    "returns": {"type": "number"}
+  },
+  {
+    "name": "fn_greet",
+    "description": "Generate a greeting message for a person by name.",
+    "parameters": {
+      "name": {"type": "string"}
+    },
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_reverse_string",
+    "description": "Reverse a string and return the reversed result.",
+    "parameters": {
+      "s": {"type": "string"}
+    },
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_multiply",
+    "description": "Multiply two numbers and return the product.",
+    "parameters": {
+      "a": {"type": "number"},
+      "b": {"type": "number"}
+    },
+    "returns": {"type": "number"}
+  },
+  {
+    "name": "fn_to_uppercase",
+    "description": "Convert a string to upper case letters.",
+    "parameters": {
+      "text": {"type": "string"}
+    },
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_is_even",
+    "description": "Check whether a whole number is even.",
+    "parameters": {
+      "n": {"type": "integer"}
+    },
+    "returns": {"type": "boolean"}
+  },
+  {
+    "name": "fn_set_alarm",
+    "description": "Set an alarm clock at a given hour and minute.",
+    "parameters": {
+      "hour": {"type": "integer"},
+      "minute": {"type": "integer"},
+      "enabled": {"type": "boolean"}
+    },
+    "returns": {"type": "boolean"}
+  },
+  {
+    "name": "fn_sum_list",
+    "description": "Sum every number contained in a list of numbers.",
+    "parameters": {
+      "values": {"type": "array", "items": {"type": "number"}}
+    },
+    "returns": {"type": "number"}
+  },
+  {
+    "name": "fn_create_user",
+    "description": "Create a user account from a name and an age.",
+    "parameters": {
+      "profile": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "age": {"type": "integer"}
+        }
+      }
+    },
+    "returns": {"type": "boolean"}
+  }
+]
